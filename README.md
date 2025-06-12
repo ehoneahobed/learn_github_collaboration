@@ -1,4 +1,5 @@
- Names of contributors
+## Names of contributors
+
 - Obed Ehoneah
 - James Nzioka
 - Biniyam Ambachew
