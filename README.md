@@ -10,4 +10,4 @@ After forking this Repository, update this README by adding your name to the lis
 - James Nzioka
 - Biniyam Ambachew
 - Irakoze Aime Rodrigue
-["[Irakoze Aime Rodrigue]"]
+- ["[Irakoze Aime Rodrigue]"]
