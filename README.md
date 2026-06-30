@@ -1,12 +1,16 @@
+# Learn GitHub Collaboration
 
-# Learn Github Collaboration
-This repository is meant to be a sample repository for users to learn how to collaborate on GitHub. You can fork it, make changes and make a PR just to learn that workflow
+A sample repository designed to teach the **GitHub fork-and-pull-request collaboration workflow**. Fork the repo, add your name to the contributors list, and submit a PR to practice.
 
-## What changes to make
-After forking this Repository, update this README by adding your name to the list below.
+## How to Contribute
 
-## Names of contributors
-- Polymerthcedric (Fidel Cedric Odoyo)
-- Obed Ehoneah
-- James Nzioka
-- Biniyam Ambachew
+1. Fork this repository
+2. Clone your fork: `git clone https://github.com/your-username/learn_github_collaboration.git`
+3. Add your name to the `README.md` contributors list
+4. Commit: `git add . && git commit -m "Add <your-name> to contributors"`
+5. Push: `git push origin main`
+6. Open a Pull Request on GitHub
+
+## Contributors
+
+- Fidel Odoyo
